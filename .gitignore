@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+.last_hourly_run
+.last_weekly_run
+monitors/state/
